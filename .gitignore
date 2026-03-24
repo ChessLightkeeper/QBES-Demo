@@ -1,0 +1,29 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node / Electron dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+out/
+release/
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# Local checkpoint snapshots
+.qbes-checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
