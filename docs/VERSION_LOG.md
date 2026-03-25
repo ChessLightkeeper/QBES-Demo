@@ -15,6 +15,13 @@
 
 ## Entries
 - Date: 2026-03-25
+- Feature: Smoothed transient battle popups and removed slanted button framing across the `v1.3` prototype UI.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Main battle and answer buttons now render as straight neon-bordered rectangles; transient popup text now fades in and out for less jarring combat/question transitions.
+
+- Date: 2026-03-25
 - Feature: Bumped public QBES prototype version to `v1.3` and preserved the pre-bump `v1.2` project as a compressed backup.
 - Git commit:
 - Checkpoint ID:
