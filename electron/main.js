@@ -31,7 +31,7 @@ function createWindow() {
     return { action: "deny" };
   });
 
-  window.loadFile(path.join(__dirname, "..", "QBES_Battle_Prototype_v1.1.html"));
+  window.loadFile(path.join(__dirname, "..", "QBES_Battle_Prototype_v1.3.html"));
 }
 
 app.whenReady().then(() => {

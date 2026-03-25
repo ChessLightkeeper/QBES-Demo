@@ -15,6 +15,20 @@
 
 ## Entries
 - Date: 2026-03-25
+- Feature: Bumped public QBES prototype version to `v1.3` and preserved the pre-bump `v1.2` project as a compressed backup.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Primary HTML renamed to `QBES_Battle_Prototype_v1.3.html`; Electron semver set to `1.3.0`; Windows executable naming now targets `QBES Battle Prototype v1.3.exe`; compressed `v1.2` project archive saved to `.stable-releases/archives/QBES_Demo_v1.2_project_2026-03-25.zip`.
+
+- Date: 2026-03-25
+- Feature: Bumped public QBES prototype version to `v1.2` after UI / UX flow updates.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Primary HTML renamed to `QBES_Battle_Prototype_v1.2.html`; Electron semver set to `1.2.0`; Windows executable naming now targets `QBES Battle Prototype v1.2.exe`.
+
+- Date: 2026-03-25
 - Feature: Introduced public file-version naming for the playable QBES prototype.
 - Git commit:
 - Checkpoint ID:
