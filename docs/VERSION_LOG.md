@@ -15,6 +15,13 @@
 
 ## Entries
 - Date: 2026-03-25
+- Feature: Refreshed the Myra and Void sprite asset set in the `v1.3` prototype and tuned Myra's power-idle presentation after live testing.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Source now uses local transparent PNG assets for Myra idle, attack, defense, hit, and power-idle states plus the corrected Void idle sprite; Myra power-idle was resized and lowered in the live `v1.3` prototype to match the tested composition.
+
+- Date: 2026-03-25
 - Feature: Replaced the battle background with the new skyline art, flipped it horizontally, and enlarged enemy turn-order markers in the `v1.3` prototype.
 - Git commit:
 - Checkpoint ID:
