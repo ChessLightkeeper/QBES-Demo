@@ -28,8 +28,8 @@
 - Full production integration beyond what is needed to hand off the module cleanly
 
 ## Current State
-- Current public prototype version: `v1.3`
-- Primary prototype file: `QBES_Battle_Prototype_v1.3.html`
+- Current public prototype version: `v1.4`
+- Primary prototype file: `QBES_Battle_Prototype_v1.4.html`
 - Audio asset: `Cyber_Clash.mp3`
 - Electron wrapper files live in `electron/` and `package.json`
 - The project currently behaves as a standalone battle prototype and still needs refactoring into a cleaner handoff-ready MVP.

@@ -15,6 +15,13 @@
 
 ## Entries
 - Date: 2026-03-25
+- Feature: Preserved the tested `v1.3` build as a checkpoint and stable snapshot, then bumped public prototype naming to `v1.4`.
+- Git commit:
+- Checkpoint ID: `v0004`
+- Stable cut: `stable-0002`
+- Notes: Pre-bump packaged-build archive saved to `.stable-releases/archives/QBES_Battle_Prototype_v1.3_build_2026-03-25.zip`; primary HTML renamed to `QBES_Battle_Prototype_v1.4.html`; Electron semver set to `1.4.0`; Windows executable naming now targets `QBES Battle Prototype v1.4.exe`.
+
+- Date: 2026-03-25
 - Feature: Refreshed the Myra and Void sprite asset set in the `v1.3` prototype and tuned Myra's power-idle presentation after live testing.
 - Git commit:
 - Checkpoint ID:
