@@ -14,7 +14,8 @@
   "build": {
     "appId": "com.qbes.battleprototype",
     "productName": "QBES Battle Prototype",
-    "asar": false,
+    "icon": "assets/icon.ico",
+    "asar": true,
     "files": [
       "electron/**/*",
       "QBES_Battle_Prototype.html",
@@ -36,7 +37,7 @@
     }
   },
   "devDependencies": {
-    "electron": "^30.0.0",
-    "electron-builder": "^24.13.3"
+    "electron": "^35.7.5",
+    "electron-builder": "^26.8.1"
   }
 }
