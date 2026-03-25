@@ -15,6 +15,13 @@
 
 ## Entries
 - Date: 2026-03-25
+- Feature: Replaced the battle background with the new skyline art, flipped it horizontally, and enlarged enemy turn-order markers in the `v1.3` prototype.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Battle background now loads from `assets/battle-background-skyline.png` for both source and Electron packaging; enemy-number badges in the turn tracker were increased in size for clearer `Void-1` / `Void-2` identification.
+
+- Date: 2026-03-25
 - Feature: Smoothed transient battle popups and removed slanted button framing across the `v1.3` prototype UI.
 - Git commit:
 - Checkpoint ID:

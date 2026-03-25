@@ -19,6 +19,7 @@
     "icon": "assets/icon.ico",
     "asar": true,
     "files": [
+      "assets/**/*",
       "electron/**/*",
       "QBES_Battle_Prototype_v1.3.html",
       "Cyber_Clash.mp3",
