@@ -25,6 +25,8 @@
 - Use `develop` for active feature work.
 - Treat `main` as the clean integration branch for verified development states.
 - Treat `stable` as the promoted stable-release pointer only.
+- Public handoff filenames should include a `v<major>.<minor>` tag for the primary HTML prototype file and packaged Windows executable.
+- Keep `package.json` semver aligned with the public label, using patch `0` unless there is a reason to increment it.
 - Commit at the end of each targeted feature.
 - Create a checkpoint before risky refactors.
 - Create another checkpoint after the risky refactor is working.
