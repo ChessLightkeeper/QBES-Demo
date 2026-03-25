@@ -23,6 +23,7 @@ coverage/
 
 # Local checkpoint snapshots
 .qbes-checkpoints/
+.stable-releases/
 
 # Temporary files
 *.tmp

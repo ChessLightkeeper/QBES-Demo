@@ -1,0 +1,42 @@
+{
+  "name": "qbes-battle-prototype",
+  "version": "0.1.0",
+  "description": "Electron wrapper for the QBES 2D turn-based battle prototype.",
+  "private": true,
+  "main": "electron/main.js",
+  "author": "ChessLightkeeper",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "package:dir": "electron-builder --dir",
+    "package:win": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.qbes.battleprototype",
+    "productName": "QBES Battle Prototype",
+    "asar": false,
+    "files": [
+      "electron/**/*",
+      "QBES_Battle_Prototype.html",
+      "Cyber_Clash.mp3",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}
