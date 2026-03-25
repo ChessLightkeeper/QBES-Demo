@@ -35,6 +35,13 @@
 - Stable cuts must come from committed Git history, not dirty working files.
 - Do not start a new milestone with a dirty working tree.
 
+## UI / UX Rules
+- Default to a dark-mode presentation across the QBES module.
+- Use neon glow / vaporwave accents, outlines, and borders instead of flat neutral framing.
+- Reserve green and blue accent families for heroic / player-aligned elements.
+- Reserve purple accent families for anti-hero or ambiguous-alignment elements.
+- Reserve red, grey, or black accent families for enemy / hostile elements.
+
 ## Agent Notes
 - Treat `docs/MASTER_OVERVIEW.md` as the project context anchor.
 - Use `docs/Mask_Program_Overview.md` and `docs/Mask_Elementary_Summary.md` as high-level product reference.
