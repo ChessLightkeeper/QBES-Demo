@@ -14,6 +14,13 @@
 - Record stable release promotions created by `stable_cut.ps1`.
 
 ## Entries
+- Date: 2026-03-26
+- Feature: Bumped the public prototype to `v1.5` and rolled in the latest UX polish for startup scaling and battle-menu hover guidance.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Primary HTML renamed to `QBES_Battle_Prototype_v1.5.html`; Electron semver set to `1.5.0`; Windows executable naming now targets `QBES Battle Prototype v1.5.exe`; startup now hides the game until initial scaling is applied; battle action and power buttons now show hover descriptions for Light Attack, Heavy Attack, Proxy Call, and Heal.
+
 - Date: 2026-03-25
 - Feature: Preserved the tested `v1.3` build as a checkpoint and stable snapshot, then bumped public prototype naming to `v1.4`.
 - Git commit:
