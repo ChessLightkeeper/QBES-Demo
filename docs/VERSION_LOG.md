@@ -14,6 +14,13 @@
 - Record stable release promotions created by `stable_cut.ps1`.
 
 ## Entries
+- Date: 2026-03-27
+- Feature: Added the animated Myra idle sheet and the new `Noor's Focus` cooldown power to the live `v1.6` prototype.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Source now uses `assets/myra-idle-sprite-animation.png` for the 29-frame idle loop; `Noor's Focus` fills power slot 4 with local cut-in/VO assets, applies `+1 RAM` on successful attack/defense checks until the next player turn, and uses the new generic cooldown overlay/state flow in the battle powers menu.
+
 - Date: 2026-03-26
 - Feature: Bumped the public prototype to `v1.6` and rolled in the prep-screen flow, new power assets, `Jaylen's Gambit`, and the in-battle powers-menu layout fix.
 - Git commit:
