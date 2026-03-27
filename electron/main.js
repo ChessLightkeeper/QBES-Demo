@@ -1,6 +1,8 @@
 const path = require("path");
 const { app, BrowserWindow, shell } = require("electron");
 
+app.commandLine.appendSwitch("autoplay-policy", "no-user-gesture-required");
+
 const WINDOW_OPTIONS = {
   width: 1280,
   height: 840,
@@ -22,8 +24,15 @@ function createWindow() {
   const window = new BrowserWindow(WINDOW_OPTIONS);
 
   window.removeMenu();
+  window.webContents.on("did-finish-load", () => {
+    window.webContents.setAudioMuted(false);
+  });
   window.once("ready-to-show", () => {
     window.show();
+    window.focus();
+    window.webContents
+      .executeJavaScript("typeof startPrepMusic === 'function' && startPrepMusic();", true)
+      .catch(() => {});
   });
 
   window.webContents.setWindowOpenHandler(({ url }) => {
@@ -31,7 +40,7 @@ function createWindow() {
     return { action: "deny" };
   });
 
-  window.loadFile(path.join(__dirname, "..", "QBES_Battle_Prototype_v1.5.html"));
+  window.loadFile(path.join(__dirname, "..", "QBES_Battle_Prototype_v1.6.html"));
 }
 
 app.whenReady().then(() => {

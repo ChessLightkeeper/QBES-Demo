@@ -1,6 +1,6 @@
 {
   "name": "qbes-battle-prototype",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Electron wrapper for the QBES 2D turn-based battle prototype.",
   "private": true,
   "main": "electron/main.js",
@@ -14,14 +14,14 @@
   "build": {
     "appId": "com.qbes.battleprototype",
     "productName": "QBES Battle Prototype",
-    "executableName": "QBES Battle Prototype v1.5",
-    "artifactName": "QBES Battle Prototype v1.5.${ext}",
+    "executableName": "QBES Battle Prototype v1.6",
+    "artifactName": "QBES Battle Prototype v1.6.${ext}",
     "icon": "assets/icon.ico",
     "asar": true,
     "files": [
       "assets/**/*",
       "electron/**/*",
-      "QBES_Battle_Prototype_v1.5.html",
+      "QBES_Battle_Prototype_v1.6.html",
       "Cyber_Clash.mp3",
       "package.json"
     ],

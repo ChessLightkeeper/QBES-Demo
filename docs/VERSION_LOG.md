@@ -15,6 +15,13 @@
 
 ## Entries
 - Date: 2026-03-26
+- Feature: Bumped the public prototype to `v1.6` and rolled in the prep-screen flow, new power assets, `Jaylen's Gambit`, and the in-battle powers-menu layout fix.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Primary HTML renamed to `QBES_Battle_Prototype_v1.6.html`; Electron semver set to `1.6.0`; Windows executable naming now targets `QBES Battle Prototype v1.6.exe`; prep flow now uses local MASK art/audio assets; battle powers now include `Jaylen's Gambit`; powers hover text now renders as a popup above the menu so the 4-slot powers submenu stays inside the HUD frame.
+
+- Date: 2026-03-26
 - Feature: Bumped the public prototype to `v1.5` and rolled in the latest UX polish for startup scaling and battle-menu hover guidance.
 - Git commit:
 - Checkpoint ID:
