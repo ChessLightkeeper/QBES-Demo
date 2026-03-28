@@ -15,6 +15,13 @@
 
 ## Entries
 - Date: 2026-03-27
+- Feature: Refined the `v1.6` prep-screen loadout UI and wired cut-in / VO assets for Alex, Kaia, and Felix.
+- Git commit:
+- Checkpoint ID: `v0005`
+- Stable cut:
+- Notes: Prep screen now supports live `+` / `-` loadout swapping with the shared tooltip moved onto the portrait frame, rebalanced selected/known power panels, and updated power-card presentation; Alex, Kaia, and Felix now use local cut-in art and voice lines through the shared cut-in system; Kaia's display name is now `Kaia's Pyrotechnics`.
+
+- Date: 2026-03-27
 - Feature: Added the animated Myra idle sheet and the new `Noor's Focus` cooldown power to the live `v1.6` prototype.
 - Git commit:
 - Checkpoint ID:
