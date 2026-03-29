@@ -1,5 +1,7 @@
 const path = require("path");
 const { app, BrowserWindow, shell } = require("electron");
+const { entryHtml } = require("./qbes-runtime");
+const ALLOWED_EXTERNAL_PROTOCOLS = new Set(["https:", "http:"]);
 
 app.commandLine.appendSwitch("autoplay-policy", "no-user-gesture-required");
 
@@ -30,17 +32,23 @@ function createWindow() {
   window.once("ready-to-show", () => {
     window.show();
     window.focus();
-    window.webContents
-      .executeJavaScript("typeof startPrepMusic === 'function' && startPrepMusic();", true)
-      .catch(() => {});
   });
 
   window.webContents.setWindowOpenHandler(({ url }) => {
-    shell.openExternal(url);
+    try {
+      const parsed = new URL(url);
+      if (ALLOWED_EXTERNAL_PROTOCOLS.has(parsed.protocol)) {
+        shell.openExternal(parsed.toString());
+      } else {
+        console.warn("Blocked external URL with unsupported protocol:", url);
+      }
+    } catch {
+      console.warn("Blocked invalid external URL:", url);
+    }
     return { action: "deny" };
   });
 
-  window.loadFile(path.join(__dirname, "..", "QBES_Battle_Prototype_v1.6.html"));
+  window.loadFile(path.join(__dirname, "..", entryHtml));
 }
 
 app.whenReady().then(() => {

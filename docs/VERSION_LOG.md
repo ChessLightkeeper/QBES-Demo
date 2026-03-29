@@ -14,6 +14,13 @@
 - Record stable release promotions created by `stable_cut.ps1`.
 
 ## Entries
+- Date: 2026-03-29
+- Feature: Bumped the public prototype to `v1.7` and rolled in the latest prep-screen polish plus runtime QA cleanup.
+- Git commit:
+- Checkpoint ID:
+- Stable cut:
+- Notes: Primary HTML renamed to `QBES_Battle_Prototype_v1.7.html`; Electron semver set to `1.7.0`; Windows executable naming now targets `QBES Battle Prototype v1.7.exe`; shipped the prep-screen panel rebalance, floating `+` / `-` equip badges, portrait-corner tooltip placement, heavy-attack routing fix, externalized SFX assets, and the completed scoped QA/runtime hardening pass.
+
 - Date: 2026-03-27
 - Feature: Refined the `v1.6` prep-screen loadout UI and wired cut-in / VO assets for Alex, Kaia, and Felix.
 - Git commit:
