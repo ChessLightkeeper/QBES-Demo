@@ -31,3 +31,8 @@
 - Decision: Product planning for this repo should actively optimize for post-MVP scaling and clean developer handoff.
 - Reason: The expected path after prototype validation is rapid scaling into a broader implementation.
 - Impact: PM/advisor guidance should challenge brittle shortcuts and emphasize data shape, module boundaries, versioning discipline, and maintainable extension points.
+
+- Date: 2026-04-14
+- Decision: All sprite sheets and image assets will be hosted in an AWS S3 bucket and loaded at runtime via backend-generated signed URLs rather than embedded as base64 or bundled local files.
+- Reason: Base64-embedded assets bloat the monolithic HTML file significantly, increasing parse cost and making the file harder to maintain. Bundled local assets create packaging overhead and complicate future content updates. S3-hosted assets with signed URLs keep the runtime file lean and decouple content from code.
+- Impact: The Electron app will fetch a signed URL manifest from a backend endpoint on launch (`GET /assets/signed-urls`). The backend generates fresh signed URLs with a 7-day TTL (`ExpiresIn: 604800`) using IAM user credentials against the `electron-asset-package` bucket in `us-east-1`. The renderer uses a preloader to download and cache all assets before the battle screen is shown, so in-game there is no network dependency. Assets must be renamed to remove spaces and special characters before upload. The HTML runtime replaces all hardcoded `assets/` paths with URLs from the manifest. Sprite sheets remain PNG format — streaming is not applicable to static image files and the preload-then-cache model achieves the same UX result.

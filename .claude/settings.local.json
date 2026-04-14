@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk 'NR>=237 && NR<=270 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=405 && NR<=460 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=760 && NR<=785 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=1270 && NR<=1300 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=1408 && NR<=1432 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=1608 && NR<=1620 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=353 && NR<=380 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=353 && NR<=365' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=259 && NR<=265' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=440 && NR<=490 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR==244' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=237 && NR<=265 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=368 && NR<=432 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=778 && NR<=786 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")",
+      "Bash(awk 'NR>=1287 && NR<=1302 && !/base64/' \"c:/Users/barkw/OneDrive/Desktop/QBES Demo/QBES_Battle_Prototype_v1.7.html\")"
+    ]
+  }
+}
